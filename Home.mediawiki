@@ -39,9 +39,7 @@ An sonsten kann man nur, den experimentellen und freien Encoder "aac" zu verwend
 Beispiele
 ---------
 Standard-Aufruf:
-  
   ./Filme2iPad.sh -q Film.mkv -z Film.mp4
 
 hier wird nicht die erste, sondern die dritte Tonspur verwendet ("0" ist die erste Tonspur):
-  
   ./Filme2iPad.sh -q Film.mkv -ton 2 -z Film.mp4
