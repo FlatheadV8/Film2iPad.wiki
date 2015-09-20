@@ -8,10 +8,7 @@ Der hiermit erzeugte Film hat eine maximale Auflösung von 1024x576 Bildpunkten 
 
 Es werden folgende Programme von diesem Skript verwendet:
   - mediainfo
-  - avconv (libav-tools) oder ffmpeg
-
-
-Das Skript kann (bei Bedarf) durch Variablen im Kopf angepasst werden.
+  - avconv (libav-tools) oder ffmpeg (mit ffmpeg getestet)
 
 
 FreeBSD
@@ -37,3 +34,12 @@ Linux
 -----
 Auf den großen Linux-Distributionen (zum Beispiel Ubuntu oder SUSE) muss man sich die libfaac zusammen mit (einem entsprechend angepassten) ffmpeg/avconv erst über ein nicht-Standard-Repository installieren.
 An sonsten kann man nur, den experimentellen und freien Encoder "aac" zu verwenden, jedoch nicht die ausgereifte, aber nicht freie, "libfaac".
+
+
+Beispiele
+---------
+Standard-Aufruf:
+  ./Filme2iPad.sh -q Film.mkv -z Film.mp4
+
+hier wird nicht die erste, sondern die dritte Tonspur verwendet ("0" ist die erste Tonspur):
+  ./Filme2iPad.sh -q Film.mkv -ton 2 -z Film.mp4
